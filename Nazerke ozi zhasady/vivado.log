@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Tue Mar  3 10:12:53 2026
+# Process ID: 24572
+# Current directory: C:/Users/123/Nazerke ozi zhasady
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent15848 C:\Users\123\Nazerke ozi zhasady\Nazerke ozi zhasady.xpr
+# Log file: C:/Users/123/Nazerke ozi zhasady/vivado.log
+# Journal file: C:/Users/123/Nazerke ozi zhasady\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/123/Nazerke ozi zhasady/Nazerke ozi zhasady.xpr}
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/DocNav/Vivado/2018.3/data/ip'.
+open_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:06 . Memory (MB): peak = 800.000 ; gain = 156.695
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Mar  3 10:13:18 2026...
